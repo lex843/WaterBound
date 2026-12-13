@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Pip, a friendly water-drop explorer">
+ <defs>
+  <linearGradient id="water" x1=".19" x2=".85" y1=".07" y2=".97"><stop stop-color="#d8fffa"/><stop offset=".42" stop-color="#66e7e8"/><stop offset="1" stop-color="#209ed3"/></linearGradient>
+  <linearGradient id="hat" x1="0" x2="1"><stop stop-color="#ffc96b"/><stop offset="1" stop-color="#ff8c74"/></linearGradient>
+  <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#112457" flood-opacity=".24"/></filter>
+ </defs>
+ <!-- character glow -->
+ <ellipse cx="121" cy="263" rx="65" ry="12" fill="#132357" opacity=".23"/>
+ <g filter="url(#shadow)">
+  <!-- feet and satchel strap -->
+  <path d="M83 221 L79 255" stroke="#1b4476" stroke-width="13" stroke-linecap="round"/><path d="M149 221 L153 255" stroke="#1b4476" stroke-width="13" stroke-linecap="round"/>
+  <ellipse cx="70" cy="256" rx="26" ry="11" fill="#f9a47d" stroke="#15385f" stroke-width="6"/><ellipse cx="161" cy="256" rx="26" ry="11" fill="#f9a47d" stroke="#15385f" stroke-width="6"/>
+  <!-- arms -->
+  <path d="M57 159 Q19 155 21 119" stroke="#206793" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M170 164 Q200 166 210 143" stroke="#206793" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="22" cy="113" r="11" fill="#75e8ee" stroke="#1d688f" stroke-width="5"/><circle cx="211" cy="139" r="11" fill="#75e8ee" stroke="#1d688f" stroke-width="5"/>
+  <!-- body, intentionally asymmetric organic drop not emoji -->
+  <path d="M121 21 C106 53 50 104 47 162 C43 220 79 247 121 247 C168 247 195 217 190 169 C186 119 148 68 121 21Z" fill="url(#water)" stroke="#16436f" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M88 119 Q75 149 76 168" stroke="#e5fffe" stroke-width="15" fill="none" opacity=".7" stroke-linecap="round"/>
+  <path d="M151 93 Q175 135 171 149" stroke="#1b9cc4" stroke-width="8" fill="none" opacity=".34" stroke-linecap="round"/>
+  <!-- explorer sash and bag -->
+  <path d="M75 213 Q130 235 177 207" stroke="#ffcb75" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <path d="M78 198 Q132 227 173 194" stroke="#194774" stroke-width="4" stroke-dasharray="4 7" fill="none" opacity=".65"/>
+  <rect x="145" y="193" width="35" height="30" rx="8" fill="#f9b869" stroke="#20446f" stroke-width="5"/>
+  <path d="M152 202 H172 V211 H152 Z" fill="#fff0cc"/>
+  <circle cx="163" cy="208" r="3" fill="#1b4770"/>
+  <!-- face -->
+  <ellipse cx="93" cy="158" rx="10" ry="16" fill="#16375f"/><ellipse cx="147" cy="158" rx="10" ry="16" fill="#16375f"/>
+  <circle cx="96" cy="152" r="4" fill="#fff"/><circle cx="150" cy="152" r="4" fill="#fff"/>
+  <ellipse cx="71" cy="181" rx="13" ry="7" fill="#ff91a1" opacity=".85"/><ellipse cx="166" cy="181" rx="13" ry="7" fill="#ff91a1" opacity=".85"/>
+  <path d="M104 186 Q122 207 139 186" stroke="#17426c" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- tiny explorer bandana -->
+  <path d="M72 124 Q117 146 173 122" fill="none" stroke="#fba36c" stroke-width="15" stroke-linecap="round"/>
+  <path d="M162 127 L177 160 L153 143" fill="#ffc376" stroke="#1c4f78" stroke-width="4" stroke-linejoin="round"/>
+  <!-- leaf-shaped jaunty cap -->
+  <path d="M83 91 Q85 48 125 50 Q166 49 165 94Z" fill="url(#hat)" stroke="#184776" stroke-width="6"/>
+  <path d="M76 92 Q125 77 172 92" fill="none" stroke="#153f70" stroke-width="10" stroke-linecap="round"/>
+  <path d="M125 55 Q138 34 155 35" stroke="#65b775" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M131 46 Q136 20 158 21 Q158 40 131 46Z" fill="#9ce69c" stroke="#246c69" stroke-width="3"/>
+ </g>
+ <!-- floating stars -->
+ <path d="M38 72 42 81 51 85 42 89 38 98 34 89 25 85 34 81Z" fill="#ffe38a"/>
+ <path d="M195 76 198 82 204 85 198 88 195 94 192 88 186 85 192 82Z" fill="#fff3cc"/>
+</svg>
